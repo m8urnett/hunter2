@@ -302,7 +302,7 @@
   <head>
     <!-- Most of this table will be recalculated by the compiler -->
     <tableVersion value="1.0"/>
-    <fontRevision value="1.005"/>
+    <fontRevision value="1.007"/>
     <checkSumAdjustment value="0xc98e16d7"/>
     <magicNumber value="0x5f0f3cf5"/>
     <flags value="00000000 00000011"/>
@@ -1109,22 +1109,22 @@
       Copyright 2020 The DM Mono Project Authors (https://www.github.com/googlefonts/dm-mono)
     </namerecord>
     <namerecord nameID="1" platformID="1" platEncID="0" langID="0x0" unicode="True">
-      HunterTwoPeek Smooth
+      Hunter2Peek
     </namerecord>
     <namerecord nameID="2" platformID="1" platEncID="0" langID="0x0" unicode="True">
       Regular
     </namerecord>
     <namerecord nameID="3" platformID="1" platEncID="0" langID="0x0" unicode="True">
-      HunterTwoPeekSmooth-Regular-1.006
+      Hunter2Peek-Regular-1.007
     </namerecord>
     <namerecord nameID="4" platformID="1" platEncID="0" langID="0x0" unicode="True">
-      HunterTwoPeek Smooth Regular
+      Hunter2Peek
     </namerecord>
     <namerecord nameID="5" platformID="1" platEncID="0" langID="0x0" unicode="True">
-      Version 1.006
+      Version 1.007
     </namerecord>
     <namerecord nameID="6" platformID="1" platEncID="0" langID="0x0" unicode="True">
-      HunterTwoPeekSmooth-Regular
+      Hunter2Peek-Regular
     </namerecord>
     <namerecord nameID="13" platformID="1" platEncID="0" langID="0x0" unicode="True">
       Copyright 2020 The DM Mono Project Authors (https://www.github.com/googlefonts/dm-mono)
@@ -1229,22 +1229,22 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       Copyright 2020 The DM Mono Project Authors (https://www.github.com/googlefonts/dm-mono)
     </namerecord>
     <namerecord nameID="1" platformID="3" platEncID="1" langID="0x409">
-      HunterTwoPeek Smooth
+      Hunter2Peek
     </namerecord>
     <namerecord nameID="2" platformID="3" platEncID="1" langID="0x409">
       Regular
     </namerecord>
     <namerecord nameID="3" platformID="3" platEncID="1" langID="0x409">
-      HunterTwoPeekSmooth-Regular-1.006
+      Hunter2Peek-Regular-1.007
     </namerecord>
     <namerecord nameID="4" platformID="3" platEncID="1" langID="0x409">
-      HunterTwoPeek Smooth Regular
+      Hunter2Peek
     </namerecord>
     <namerecord nameID="5" platformID="3" platEncID="1" langID="0x409">
-      Version 1.006
+      Version 1.007
     </namerecord>
     <namerecord nameID="6" platformID="3" platEncID="1" langID="0x409">
-      HunterTwoPeekSmooth-Regular
+      Hunter2Peek-Regular
     </namerecord>
     <namerecord nameID="13" platformID="3" platEncID="1" langID="0x409">
       Copyright 2020 The DM Mono Project Authors (https://www.github.com/googlefonts/dm-mono)

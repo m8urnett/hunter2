@@ -208,7 +208,7 @@
   <head>
     <!-- Most of this table will be recalculated by the compiler -->
     <tableVersion value="1.0"/>
-    <fontRevision value="1.007"/>
+    <fontRevision value="1.008"/>
     <checkSumAdjustment value="0xc0687107"/>
     <magicNumber value="0x5f0f3cf5"/>
     <flags value="00000000 00000011"/>
@@ -927,13 +927,13 @@
       Regular
     </namerecord>
     <namerecord nameID="3" platformID="1" platEncID="0" langID="0x0" unicode="True">
-      Hunter2-Regular-1.007
+      Hunter2-Regular-1.008
     </namerecord>
     <namerecord nameID="4" platformID="1" platEncID="0" langID="0x0" unicode="True">
       Hunter2
     </namerecord>
     <namerecord nameID="5" platformID="1" platEncID="0" langID="0x0" unicode="True">
-      Version 1.007
+      Version 1.008
     </namerecord>
     <namerecord nameID="6" platformID="1" platEncID="0" langID="0x0" unicode="True">
       Hunter2-Regular
@@ -1047,13 +1047,13 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       Regular
     </namerecord>
     <namerecord nameID="3" platformID="3" platEncID="1" langID="0x409">
-      Hunter2-Regular-1.007
+      Hunter2-Regular-1.008
     </namerecord>
     <namerecord nameID="4" platformID="3" platEncID="1" langID="0x409">
       Hunter2
     </namerecord>
     <namerecord nameID="5" platformID="3" platEncID="1" langID="0x409">
-      Version 1.007
+      Version 1.008
     </namerecord>
     <namerecord nameID="6" platformID="3" platEncID="1" langID="0x409">
       Hunter2-Regular

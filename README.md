@@ -2,7 +2,7 @@
 
 A novelty TrueType font that turns printable ASCII into asterisks except for the exact lowercase sequence `hunter2`.
 
-| Input | Hunter2 | Peek |
+| Input | Hunter2 | Hunter2Peek |
 | --- | --- | --- |
 | `hunter` | `******` | `*****r` |
 | `hunter2` | `hunter2` | `hunter2` |
@@ -10,36 +10,52 @@ A novelty TrueType font that turns printable ASCII into asterisks except for the
 
 **Use sample text only.** The underlying text remains readable and copyable. Applications may use fallback fonts for unsupported characters.
 
-## Source map
+## Quick start
 
-- [build.py](build.py) draws the asterisks, imports DM Mono outlines and builds both fonts.
-- [Hunter2.fea](src/Hunter2.fea) defines the lowercase match. The optional ss01 feature contains the original Word diagnostics.
-- [HunterTwoPeekSmooth.fea](src/HunterTwoPeekSmooth.fea) adds the final-character preview.
-- The TTX files hold glyph order, character mapping, metrics and metadata.
-- [demo.html](src/demo.html) contains the CSS timer and input pattern.
-
-## Try it after building
-
-Open [the offline demo](demo/index.html) in a browser. Both fonts are embedded. Each one-character edit changes the parity of the input length. CSS switches between two animations that temporarily select Peek, then return to Hunter2. There is no JavaScript. Even-length pastes may skip the animation. Backspace can reveal the previous character.
-
-## Install
-
-On Windows, open [Hunter2.ttf](fonts/Hunter2.ttf) and choose Install. Replace older versions with the same family name. Restart Word and select Hunter2. In the Font dialog (Ctrl+D), open Advanced, choose Standard and Contextual ligatures, and enable contextual alternates. Apply those settings to the paragraph style to keep them on new lines. Try typing `xhunter2x` in a single formatting run.
-
-[HunterTwoPeekSmooth.ttf](fonts/HunterTwoPeekSmooth.ttf) is optional. It shows the last printable ASCII character of a shaping run. Only the HTML demo supplies a timer. A change in formatting or script may split a match.
-
-## Build and test
-
-Use Python 3.12 with a Pillow wheel that includes RAQM. From the repository root in PowerShell run
+On Windows (PowerShell), run [build.ps1](build.ps1) to set up `.venv`, install dependencies if missing, compile both fonts, update `demo/index.html`, and run the verification suite:
 
 ```powershell
-py -3.12 -m venv .venv
+.\build.ps1
+```
+
+Optional flags: `-Install` forces dependency reinstall/upgrade from `requirements.txt`, and `-NoTest` skips `test.py`.
+
+Or run the steps manually (Python 3.12+; tested on Python 3.14 x64, with `fonttools` and `uharfbuzz`):
+
+```powershell
+py -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe build.py
 .\.venv\Scripts\python.exe test.py
 ```
 
-The build regenerates both fonts and the standalone demo without downloading fonts.
+The build regenerates `fonts/Hunter2.ttf`, `fonts/Hunter2Peek.ttf`, and the standalone `demo/index.html` without downloading fonts.
+
+## Source map
+
+- [build.ps1](build.ps1) creates/reuses `.venv`, installs dependencies when needed, builds both fonts, and runs `test.py`.
+- [build.py](build.py) draws the asterisks, imports DM Mono outlines, compiles the TTX + OpenType feature files, and embeds both fonts in `demo/index.html`.
+- [test.py](test.py) verifies demo embedding, font metadata, glyph outlines, and HarfBuzz OpenType shaping via `uharfbuzz`.
+- [Hunter2.ttx](src/Hunter2.ttx) and [Hunter2.fea](src/Hunter2.fea) define metrics, metadata, and the lowercase match (plus optional `ss01` Word diagnostics).
+- [Hunter2Peek.ttx](src/Hunter2Peek.ttx) and [Hunter2Peek.fea](src/Hunter2Peek.fea) add the final-character preview.
+- [DMMono_400Regular.ttf](src/DMMono_400Regular.ttf) supplies the source letterform outlines.
+- [demo.html](src/demo.html) contains the CSS timer and input pattern template.
+
+## Try it after building
+
+Open [the offline demo](demo/index.html) in a browser. Both fonts are embedded. Each one-character edit changes the parity of the input length. CSS switches between two animations that temporarily select `Hunter2Peek`, then return to `Hunter2`. There is no JavaScript. Even-length pastes may skip the animation. Backspace can reveal the previous character.
+
+## Install
+
+On Windows, open [Hunter2.ttf](fonts/Hunter2.ttf) and choose Install. Replace older versions with the same family name. Restart Word and select Hunter2. In the Font dialog (Ctrl+D), open Advanced, choose Standard and Contextual ligatures, and enable contextual alternates. Apply those settings to the paragraph style to keep them on new lines. Try typing `xhunter2x` in a single formatting run.
+
+[Hunter2Peek.ttf](fonts/Hunter2Peek.ttf) is optional. It shows the last printable ASCII character of a shaping run. Only the HTML demo supplies a timer. A change in formatting or script may split a match.
+
+## Troubleshooting
+
+- **`hunter2` still shows as asterisks in Word:** Enable both Standard and Contextual ligatures and Contextual alternates in the Font dialog (`Ctrl+D` → Advanced), and make sure all seven characters share a single formatting run.
+- **Old version still appears after rebuilding on Windows:** Uninstall the previous font entry or restart the application after replacing the installed `.ttf` file.
+- **Some characters are not masked:** Only printable ASCII is mapped to asterisks; other scripts, emoji, or symbols fall back to another font in the host application.
 
 ## Credits
 

@@ -1,15 +1,18 @@
 """Recompile the editable TTX sources, then embed both fonts in the offline demo."""
 from base64 import b64encode
+from math import cos, pi, sin
 from pathlib import Path
-from fontTools.ttLib import TTFont
-ROOT = Path(__file__).resolve().parent
-from fontTools.pens.ttGlyphPen import TTGlyphPen
-from fontTools.pens.transformPen import TransformPen
+from fontTools.feaLib.builder import addOpenTypeFeatures
 from fontTools.pens.recordingPen import DecomposingRecordingPen
-from math import sin, cos, pi
+from fontTools.pens.transformPen import TransformPen
+from fontTools.pens.ttGlyphPen import TTGlyphPen
+from fontTools.ttLib import TTFont, newTable
+
+ROOT = Path(__file__).resolve().parent
 folder = ROOT / 'src'
 dm = TTFont(folder / 'DMMono_400Regular.ttf')
 source = dm.getGlyphSet()
+
 
 def draw(text):
     """Center each source glyph in a fixed 600-unit cell."""
@@ -21,6 +24,7 @@ def draw(text):
         source[glyph].draw(rec)
         rec.replay(TransformPen(p, (scale, 0, 0, scale, 600 * i + 300 - source[glyph].width * scale / 2, 0)))
     return p.glyph()
+
 
 def star():
     """Draw six arms with rounded tips using quadratic curves."""
@@ -37,9 +41,9 @@ def star():
     p.closePath()
     return p.glyph()
 
+
 def generate_outlines(f):
     """Build masks, the full-word ligature and optional single-character previews."""
-    from fontTools.ttLib import newTable
     f['glyf'] = newTable('glyf')
     f['glyf'].glyphs = {}
     f['glyf'].glyphOrder = f.getGlyphOrder()
@@ -55,29 +59,30 @@ def generate_outlines(f):
         f['glyf'][n] = g
         g.recalcBounds(f['glyf'])
         f['hmtx'][n] = (f['hmtx'][n][0], g.xMin)
-from fontTools.feaLib.builder import addOpenTypeFeatures
 
 
 def build():
-    for folder in ('fonts', 'demo'):
-        (ROOT / folder).mkdir(exist_ok=True)
+    for out_dir in ('fonts', 'demo'):
+        (ROOT / out_dir).mkdir(exist_ok=True)
     html = (ROOT / 'src/demo.html').read_text(encoding='utf-8')
     for name, placeholder in [('Hunter2', '@HunterTwo@'),
-                              ('HunterTwoPeekSmooth', '@HunterTwoPeek@')]:
+                              ('Hunter2Peek', '@HunterTwoPeek@')]:
         font = TTFont(recalcTimestamp=False)
         font.importXML(str(ROOT / 'src' / (name + '.ttx')))
         generate_outlines(font)
-        addOpenTypeFeatures(font, str(ROOT / "src" / (name + ".fea")))
+        addOpenTypeFeatures(font, str(ROOT / 'src' / (name + '.fea')))
         # TTX trims the final newline from the embedded license.
-        for record in font["name"].names:
+        for record in font['name'].names:
             if record.nameID == 13:
-                record.string = record.toUnicode().rstrip("\n") + "\n"
+                record.string = record.toUnicode().rstrip('\n') + '\n'
         output = ROOT / 'fonts' / (name + '.ttf')
         font.save(str(output))
+        print(f'Built {output.relative_to(ROOT).as_posix()} (v{font["head"].fontRevision:.3f})')
         if html.count(placeholder) != 1:
             raise ValueError(f'Missing or duplicated template marker {placeholder}')
         html = html.replace(placeholder, b64encode(output.read_bytes()).decode('ascii'))
     (ROOT / 'demo/index.html').write_bytes(html.encode('utf-8'))
+    print('Built demo/index.html')
 
 
 if __name__ == '__main__':
