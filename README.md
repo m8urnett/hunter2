@@ -1,6 +1,6 @@
 # Hunter2
 
-A novelty TrueType font that turns everything you type into asterisks, except for when you type [hunter2](https://knowyourmeme.com/memes/). This thing is mostly AI-generated and probably not for production use!
+A TrueType font that turns everything you type into asterisks, except for when you type [hunter2](https://knowyourmeme.com/memes/). This thing is mostly AI-generated and probably not for production use!
 
 ![Hunter2 font example showing asterisks and revealed hunter2](example.png)
 
