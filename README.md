@@ -1,8 +1,10 @@
 # Hunter2
 
-A novelty TrueType font that turns printable ASCII into asterisks except for when you type `hunter2`. Mostly AI-generated and probaly not for production use!
+A novelty TrueType font that turns printable ASCII into asterisks except for when you type [hunter2](https://knowyourmeme.com/memes/). This thing is mostly AI-generated and probaly not for production use!
 
-There are two fonts, the regular one and an experimental version that reveals the last character typed until you type the next character. Kind of flawed and it never hides the last character. However, the concept can be made workable with a small amount of css.
+![Hunter2 font example showing asterisks and revealed hunter2](example.png)
+
+There are two fonts, the regular one and an experimental version that reveals the last character typed until you type the next character. Kind of flawed and it never hides the last character. However, the concept can be made workable with a small amount of css. 
 
 | Input | Hunter2 | Hunter2Peek |
 | --- | --- | --- |
