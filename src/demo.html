@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src data:; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>Hunter2 · CSS typing test</title>
+<style>
+@font-face{font-family:Mask;src:url(data:font/ttf;base64,@HunterTwo@) format("truetype")}
+@font-face{font-family:Peek;src:url(data:font/ttf;base64,@HunterTwoPeek@) format("truetype")}
+*{box-sizing:border-box}
+body{margin:0;background:#101519;color:#eff4f3;font:16px/1.55 system-ui,Arial,sans-serif;min-height:100vh;display:grid;place-items:center}
+main{width:min(660px,92vw);padding:36px 0}
+header,.row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+header,small,legend,.row{font:600 12px/1.5 ui-monospace,Consolas,monospace;letter-spacing:.08em;text-transform:uppercase;color:#a2b4bc}
+header{border-bottom:1px solid #36444b;padding-bottom:14px}
+b,code,header span{color:#88efc4}
+h1{font-size:clamp(44px,9vw,68px);letter-spacing:-.06em;line-height:1.1;margin:30px 0 10px}
+p{color:#c1cdd1;margin:0 0 22px}
+code{font:1em Consolas,monospace}
+form{padding:clamp(14px,4vw,28px);background:#1a2329;border:1px solid #35454c;border-radius:16px}
+button{background:none;border:0;color:#88efc4;cursor:pointer;font:inherit;padding:6px}
+#entry{display:block;width:100%;border-radius:8px;border:1px solid #51616a;background:#0d1317;color:#a3ffd5;caret-color:white;font:clamp(28px,6vw,42px)/1.4 Mask,monospace;font-feature-settings:"liga" 1,"calt" 1,"rlig" 1;letter-spacing:normal;padding:17px 12px;margin:9px 0 16px;box-shadow:none}
+#entry:focus{outline:2px solid #78d8b4;outline-offset:2px}
+fieldset{display:none;margin:0;padding:0;border:0}
+legend{padding:0;margin-bottom:8px}
+fieldset label{display:inline-flex;align-items:center;gap:5px;margin-right:14px;font-size:14px;cursor:pointer}
+input[type=radio]{accent-color:#78d8b4;margin:0}
+form{--delay:500ms}
+form:has(#fast:checked){--delay:200ms}
+form:has(#slow:checked){--delay:1200ms}
+/* Each single-character edit flips validity and starts a different animation.
+   The underlying font masks again once the temporary animation expires. */
+#entry:valid{animation:evenPeek var(--delay)}
+#entry:invalid{animation:oddPeek var(--delay)}
+@keyframes oddPeek{from,to{font-family:Peek,monospace}}
+@keyframes evenPeek{from,to{font-family:Peek,monospace}}
+aside{margin:22px 0 0;color:#b5c5cb;font-size:15px}
+footer{margin-top:24px;border-top:1px solid #36444b;padding-top:14px;color:#9bafb9;font-size:13px}
+@supports selector(form:has(input)){fieldset{display:block}}
+</style>
+<main>
+<header><span>✱ ✱ ✱ &nbsp; Font lab</span>HTML + CSS only</header>
+<h1>Hunter<b>2</b></h1>
+<p>Type <code>hunter</code> one letter at a time. Pause, then add <code>2</code>.</p>
+<form autocomplete="off" novalidate>
+<div class="row"><label for="entry">Test text</label><button type="reset">Reset</button></div>
+<input autofocus type="text" id="entry" pattern="(..)*" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" aria-describedby="hint">
+<fieldset><legend>Reveal time</legend>
+<label><input id="fast" name="speed" type="radio">200 ms</label>
+<label><input name="speed" type="radio" checked>500 ms</label>
+<label><input id="slow" name="speed" type="radio">1.2 s</label>
+</fieldset>
+</form>
+<aside id="hint">The last character should briefly appear, then turn into an asterisk. Lowercase <code>hunter2</code> stays visible. Try <code>Hunter2</code> to compare.</aside>
+<footer>Use sample text only. The field contains plain text. Nothing is submitted. Backspace can flash the preceding character, and pasting an even number of characters may skip the reveal.</footer>
+</main>
+</html>

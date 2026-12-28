@@ -1,0 +1,1384 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ttFont sfntVersion="\x00\x01\x00\x00" ttLibVersion="4.61">
+
+  <GlyphOrder>
+    <!-- The 'id' attribute is only for humans; it is ignored when parsed. -->
+    <GlyphID id="0" name=".notdef"/>
+    <GlyphID id="1" name="asterisk"/>
+    <GlyphID id="2" name="maskh"/>
+    <GlyphID id="3" name="masku"/>
+    <GlyphID id="4" name="maskn"/>
+    <GlyphID id="5" name="maskt"/>
+    <GlyphID id="6" name="maske"/>
+    <GlyphID id="7" name="maskr"/>
+    <GlyphID id="8" name="mask2"/>
+    <GlyphID id="9" name="showh"/>
+    <GlyphID id="10" name="showu"/>
+    <GlyphID id="11" name="shown"/>
+    <GlyphID id="12" name="showt"/>
+    <GlyphID id="13" name="showe"/>
+    <GlyphID id="14" name="showr"/>
+    <GlyphID id="15" name="show2"/>
+    <GlyphID id="16" name="reveal"/>
+    <GlyphID id="17" name="space"/>
+    <GlyphID id="18" name="uni0021"/>
+    <GlyphID id="19" name="uni0022"/>
+    <GlyphID id="20" name="uni0023"/>
+    <GlyphID id="21" name="uni0024"/>
+    <GlyphID id="22" name="uni0025"/>
+    <GlyphID id="23" name="uni0026"/>
+    <GlyphID id="24" name="uni0027"/>
+    <GlyphID id="25" name="uni0028"/>
+    <GlyphID id="26" name="uni0029"/>
+    <GlyphID id="27" name="uni002B"/>
+    <GlyphID id="28" name="uni002C"/>
+    <GlyphID id="29" name="uni002D"/>
+    <GlyphID id="30" name="uni002E"/>
+    <GlyphID id="31" name="uni002F"/>
+    <GlyphID id="32" name="uni0030"/>
+    <GlyphID id="33" name="uni0031"/>
+    <GlyphID id="34" name="uni0033"/>
+    <GlyphID id="35" name="uni0034"/>
+    <GlyphID id="36" name="uni0035"/>
+    <GlyphID id="37" name="uni0036"/>
+    <GlyphID id="38" name="uni0037"/>
+    <GlyphID id="39" name="uni0038"/>
+    <GlyphID id="40" name="uni0039"/>
+    <GlyphID id="41" name="uni003A"/>
+    <GlyphID id="42" name="uni003B"/>
+    <GlyphID id="43" name="uni003C"/>
+    <GlyphID id="44" name="uni003D"/>
+    <GlyphID id="45" name="uni003E"/>
+    <GlyphID id="46" name="uni003F"/>
+    <GlyphID id="47" name="uni0040"/>
+    <GlyphID id="48" name="uni0041"/>
+    <GlyphID id="49" name="uni0042"/>
+    <GlyphID id="50" name="uni0043"/>
+    <GlyphID id="51" name="uni0044"/>
+    <GlyphID id="52" name="uni0045"/>
+    <GlyphID id="53" name="uni0046"/>
+    <GlyphID id="54" name="uni0047"/>
+    <GlyphID id="55" name="uni0048"/>
+    <GlyphID id="56" name="uni0049"/>
+    <GlyphID id="57" name="uni004A"/>
+    <GlyphID id="58" name="uni004B"/>
+    <GlyphID id="59" name="uni004C"/>
+    <GlyphID id="60" name="uni004D"/>
+    <GlyphID id="61" name="uni004E"/>
+    <GlyphID id="62" name="uni004F"/>
+    <GlyphID id="63" name="uni0050"/>
+    <GlyphID id="64" name="uni0051"/>
+    <GlyphID id="65" name="uni0052"/>
+    <GlyphID id="66" name="uni0053"/>
+    <GlyphID id="67" name="uni0054"/>
+    <GlyphID id="68" name="uni0055"/>
+    <GlyphID id="69" name="uni0056"/>
+    <GlyphID id="70" name="uni0057"/>
+    <GlyphID id="71" name="uni0058"/>
+    <GlyphID id="72" name="uni0059"/>
+    <GlyphID id="73" name="uni005A"/>
+    <GlyphID id="74" name="uni005B"/>
+    <GlyphID id="75" name="uni005C"/>
+    <GlyphID id="76" name="uni005D"/>
+    <GlyphID id="77" name="uni005E"/>
+    <GlyphID id="78" name="uni005F"/>
+    <GlyphID id="79" name="uni0060"/>
+    <GlyphID id="80" name="uni0061"/>
+    <GlyphID id="81" name="uni0062"/>
+    <GlyphID id="82" name="uni0063"/>
+    <GlyphID id="83" name="uni0064"/>
+    <GlyphID id="84" name="uni0066"/>
+    <GlyphID id="85" name="uni0067"/>
+    <GlyphID id="86" name="uni0069"/>
+    <GlyphID id="87" name="uni006A"/>
+    <GlyphID id="88" name="uni006B"/>
+    <GlyphID id="89" name="uni006C"/>
+    <GlyphID id="90" name="uni006D"/>
+    <GlyphID id="91" name="uni006F"/>
+    <GlyphID id="92" name="uni0070"/>
+    <GlyphID id="93" name="uni0071"/>
+    <GlyphID id="94" name="uni0073"/>
+    <GlyphID id="95" name="uni0076"/>
+    <GlyphID id="96" name="uni0077"/>
+    <GlyphID id="97" name="uni0078"/>
+    <GlyphID id="98" name="uni0079"/>
+    <GlyphID id="99" name="uni007A"/>
+    <GlyphID id="100" name="uni007B"/>
+    <GlyphID id="101" name="uni007C"/>
+    <GlyphID id="102" name="uni007D"/>
+    <GlyphID id="103" name="uni007E"/>
+    <GlyphID id="104" name="uni00A0"/>
+    <GlyphID id="105" name="uni00A1"/>
+    <GlyphID id="106" name="uni00A2"/>
+    <GlyphID id="107" name="uni00A3"/>
+    <GlyphID id="108" name="uni00A4"/>
+    <GlyphID id="109" name="uni00A5"/>
+    <GlyphID id="110" name="uni00A6"/>
+    <GlyphID id="111" name="uni00A7"/>
+    <GlyphID id="112" name="uni00A8"/>
+    <GlyphID id="113" name="uni00A9"/>
+    <GlyphID id="114" name="uni00AA"/>
+    <GlyphID id="115" name="uni00AB"/>
+    <GlyphID id="116" name="uni00AC"/>
+    <GlyphID id="117" name="uni00AD"/>
+    <GlyphID id="118" name="uni00AE"/>
+    <GlyphID id="119" name="uni00AF"/>
+    <GlyphID id="120" name="uni00B0"/>
+    <GlyphID id="121" name="uni00B1"/>
+    <GlyphID id="122" name="uni00B2"/>
+    <GlyphID id="123" name="uni00B3"/>
+    <GlyphID id="124" name="uni00B4"/>
+    <GlyphID id="125" name="uni00B5"/>
+    <GlyphID id="126" name="uni00B6"/>
+    <GlyphID id="127" name="uni00B7"/>
+    <GlyphID id="128" name="uni00B8"/>
+    <GlyphID id="129" name="uni00B9"/>
+    <GlyphID id="130" name="uni00BA"/>
+    <GlyphID id="131" name="uni00BB"/>
+    <GlyphID id="132" name="uni00BC"/>
+    <GlyphID id="133" name="uni00BD"/>
+    <GlyphID id="134" name="uni00BE"/>
+    <GlyphID id="135" name="uni00BF"/>
+    <GlyphID id="136" name="uni00C0"/>
+    <GlyphID id="137" name="uni00C1"/>
+    <GlyphID id="138" name="uni00C2"/>
+    <GlyphID id="139" name="uni00C3"/>
+    <GlyphID id="140" name="uni00C4"/>
+    <GlyphID id="141" name="uni00C5"/>
+    <GlyphID id="142" name="uni00C6"/>
+    <GlyphID id="143" name="uni00C7"/>
+    <GlyphID id="144" name="uni00C8"/>
+    <GlyphID id="145" name="uni00C9"/>
+    <GlyphID id="146" name="uni00CA"/>
+    <GlyphID id="147" name="uni00CB"/>
+    <GlyphID id="148" name="uni00CC"/>
+    <GlyphID id="149" name="uni00CD"/>
+    <GlyphID id="150" name="uni00CE"/>
+    <GlyphID id="151" name="uni00CF"/>
+    <GlyphID id="152" name="uni00D0"/>
+    <GlyphID id="153" name="uni00D1"/>
+    <GlyphID id="154" name="uni00D2"/>
+    <GlyphID id="155" name="uni00D3"/>
+    <GlyphID id="156" name="uni00D4"/>
+    <GlyphID id="157" name="uni00D5"/>
+    <GlyphID id="158" name="uni00D6"/>
+    <GlyphID id="159" name="uni00D7"/>
+    <GlyphID id="160" name="uni00D8"/>
+    <GlyphID id="161" name="uni00D9"/>
+    <GlyphID id="162" name="uni00DA"/>
+    <GlyphID id="163" name="uni00DB"/>
+    <GlyphID id="164" name="uni00DC"/>
+    <GlyphID id="165" name="uni00DD"/>
+    <GlyphID id="166" name="uni00DE"/>
+    <GlyphID id="167" name="uni00DF"/>
+    <GlyphID id="168" name="uni00E0"/>
+    <GlyphID id="169" name="uni00E1"/>
+    <GlyphID id="170" name="uni00E2"/>
+    <GlyphID id="171" name="uni00E3"/>
+    <GlyphID id="172" name="uni00E4"/>
+    <GlyphID id="173" name="uni00E5"/>
+    <GlyphID id="174" name="uni00E6"/>
+    <GlyphID id="175" name="uni00E7"/>
+    <GlyphID id="176" name="uni00E8"/>
+    <GlyphID id="177" name="uni00E9"/>
+    <GlyphID id="178" name="uni00EA"/>
+    <GlyphID id="179" name="uni00EB"/>
+    <GlyphID id="180" name="uni00EC"/>
+    <GlyphID id="181" name="uni00ED"/>
+    <GlyphID id="182" name="uni00EE"/>
+    <GlyphID id="183" name="uni00EF"/>
+    <GlyphID id="184" name="uni00F0"/>
+    <GlyphID id="185" name="uni00F1"/>
+    <GlyphID id="186" name="uni00F2"/>
+    <GlyphID id="187" name="uni00F3"/>
+    <GlyphID id="188" name="uni00F4"/>
+    <GlyphID id="189" name="uni00F5"/>
+    <GlyphID id="190" name="uni00F6"/>
+    <GlyphID id="191" name="uni00F7"/>
+    <GlyphID id="192" name="uni00F8"/>
+    <GlyphID id="193" name="uni00F9"/>
+    <GlyphID id="194" name="uni00FA"/>
+    <GlyphID id="195" name="uni00FB"/>
+    <GlyphID id="196" name="uni00FC"/>
+    <GlyphID id="197" name="uni00FD"/>
+    <GlyphID id="198" name="uni00FE"/>
+    <GlyphID id="199" name="uni00FF"/>
+  </GlyphOrder>
+
+  <head>
+    <!-- Most of this table will be recalculated by the compiler -->
+    <tableVersion value="1.0"/>
+    <fontRevision value="1.007"/>
+    <checkSumAdjustment value="0xc0687107"/>
+    <magicNumber value="0x5f0f3cf5"/>
+    <flags value="00000000 00000011"/>
+    <unitsPerEm value="1000"/>
+    <created value="Thu Dec 24 19:31:15 2026"/>
+    <modified value="Fri Dec 25 23:45:28 2026"/>
+    <xMin value="66"/>
+    <yMin value="-12"/>
+    <xMax value="4136"/>
+    <yMax value="720"/>
+    <macStyle value="00000000 00000000"/>
+    <lowestRecPPEM value="3"/>
+    <fontDirectionHint value="2"/>
+    <indexToLocFormat value="0"/>
+    <glyphDataFormat value="0"/>
+  </head>
+
+  <hhea>
+    <tableVersion value="0x00010000"/>
+    <ascent value="850"/>
+    <descent value="-200"/>
+    <lineGap value="0"/>
+    <advanceWidthMax value="4200"/>
+    <minLeftSideBearing value="66"/>
+    <minRightSideBearing value="64"/>
+    <xMaxExtent value="4136"/>
+    <caretSlopeRise value="1"/>
+    <caretSlopeRun value="0"/>
+    <caretOffset value="0"/>
+    <reserved0 value="0"/>
+    <reserved1 value="0"/>
+    <reserved2 value="0"/>
+    <reserved3 value="0"/>
+    <metricDataFormat value="0"/>
+    <numberOfHMetrics value="18"/>
+  </hhea>
+
+  <maxp>
+    <!-- Most of this table will be recalculated by the compiler -->
+    <tableVersion value="0x10000"/>
+    <numGlyphs value="200"/>
+    <maxPoints value="173"/>
+    <maxContours value="8"/>
+    <maxCompositePoints value="0"/>
+    <maxCompositeContours value="0"/>
+    <maxZones value="2"/>
+    <maxTwilightPoints value="0"/>
+    <maxStorage value="0"/>
+    <maxFunctionDefs value="0"/>
+    <maxInstructionDefs value="0"/>
+    <maxStackElements value="0"/>
+    <maxSizeOfInstructions value="0"/>
+    <maxComponentElements value="0"/>
+    <maxComponentDepth value="0"/>
+  </maxp>
+
+  <OS_2>
+    <!-- The fields 'usFirstCharIndex' and 'usLastCharIndex'
+         will be recalculated by the compiler -->
+    <version value="3"/>
+    <xAvgCharWidth value="600"/>
+    <usWeightClass value="400"/>
+    <usWidthClass value="5"/>
+    <fsType value="00000000 00000000"/>
+    <ySubscriptXSize value="0"/>
+    <ySubscriptYSize value="0"/>
+    <ySubscriptXOffset value="0"/>
+    <ySubscriptYOffset value="0"/>
+    <ySuperscriptXSize value="0"/>
+    <ySuperscriptYSize value="0"/>
+    <ySuperscriptXOffset value="0"/>
+    <ySuperscriptYOffset value="0"/>
+    <yStrikeoutSize value="0"/>
+    <yStrikeoutPosition value="0"/>
+    <sFamilyClass value="0"/>
+    <panose>
+      <bFamilyType value="0"/>
+      <bSerifStyle value="0"/>
+      <bWeight value="0"/>
+      <bProportion value="0"/>
+      <bContrast value="0"/>
+      <bStrokeVariation value="0"/>
+      <bArmStyle value="0"/>
+      <bLetterForm value="0"/>
+      <bMidline value="0"/>
+      <bXHeight value="0"/>
+    </panose>
+    <ulUnicodeRange1 value="00000000 00000000 00000000 00000011"/>
+    <ulUnicodeRange2 value="00000000 00000000 00000000 00000000"/>
+    <ulUnicodeRange3 value="00000000 00000000 00000000 00000000"/>
+    <ulUnicodeRange4 value="00000000 00000000 00000000 00000000"/>
+    <achVendID value="????"/>
+    <fsSelection value="00000000 01000000"/>
+    <usFirstCharIndex value="32"/>
+    <usLastCharIndex value="255"/>
+    <sTypoAscender value="850"/>
+    <sTypoDescender value="-200"/>
+    <sTypoLineGap value="0"/>
+    <usWinAscent value="850"/>
+    <usWinDescent value="200"/>
+    <ulCodePageRange1 value="00000000 00000000 00000000 00000001"/>
+    <ulCodePageRange2 value="00000000 00000000 00000000 00000000"/>
+    <sxHeight value="610"/>
+    <sCapHeight value="672"/>
+    <usDefaultChar value="0"/>
+    <usBreakChar value="32"/>
+    <usMaxContext value="7"/>
+  </OS_2>
+
+  <hmtx>
+    <mtx name=".notdef" width="600" lsb="105"/>
+    <mtx name="asterisk" width="600" lsb="105"/>
+    <mtx name="mask2" width="600" lsb="105"/>
+    <mtx name="maske" width="600" lsb="105"/>
+    <mtx name="maskh" width="600" lsb="105"/>
+    <mtx name="maskn" width="600" lsb="105"/>
+    <mtx name="maskr" width="600" lsb="105"/>
+    <mtx name="maskt" width="600" lsb="105"/>
+    <mtx name="masku" width="600" lsb="105"/>
+    <mtx name="reveal" width="4200" lsb="83"/>
+    <mtx name="show2" width="600" lsb="74"/>
+    <mtx name="showe" width="600" lsb="66"/>
+    <mtx name="showh" width="600" lsb="83"/>
+    <mtx name="shown" width="600" lsb="88"/>
+    <mtx name="showr" width="600" lsb="84"/>
+    <mtx name="showt" width="600" lsb="80"/>
+    <mtx name="showu" width="600" lsb="83"/>
+    <mtx name="space" width="600" lsb="105"/>
+    <mtx name="uni0021" width="600" lsb="105"/>
+    <mtx name="uni0022" width="600" lsb="105"/>
+    <mtx name="uni0023" width="600" lsb="105"/>
+    <mtx name="uni0024" width="600" lsb="105"/>
+    <mtx name="uni0025" width="600" lsb="105"/>
+    <mtx name="uni0026" width="600" lsb="105"/>
+    <mtx name="uni0027" width="600" lsb="105"/>
+    <mtx name="uni0028" width="600" lsb="105"/>
+    <mtx name="uni0029" width="600" lsb="105"/>
+    <mtx name="uni002B" width="600" lsb="105"/>
+    <mtx name="uni002C" width="600" lsb="105"/>
+    <mtx name="uni002D" width="600" lsb="105"/>
+    <mtx name="uni002E" width="600" lsb="105"/>
+    <mtx name="uni002F" width="600" lsb="105"/>
+    <mtx name="uni0030" width="600" lsb="105"/>
+    <mtx name="uni0031" width="600" lsb="105"/>
+    <mtx name="uni0033" width="600" lsb="105"/>
+    <mtx name="uni0034" width="600" lsb="105"/>
+    <mtx name="uni0035" width="600" lsb="105"/>
+    <mtx name="uni0036" width="600" lsb="105"/>
+    <mtx name="uni0037" width="600" lsb="105"/>
+    <mtx name="uni0038" width="600" lsb="105"/>
+    <mtx name="uni0039" width="600" lsb="105"/>
+    <mtx name="uni003A" width="600" lsb="105"/>
+    <mtx name="uni003B" width="600" lsb="105"/>
+    <mtx name="uni003C" width="600" lsb="105"/>
+    <mtx name="uni003D" width="600" lsb="105"/>
+    <mtx name="uni003E" width="600" lsb="105"/>
+    <mtx name="uni003F" width="600" lsb="105"/>
+    <mtx name="uni0040" width="600" lsb="105"/>
+    <mtx name="uni0041" width="600" lsb="105"/>
+    <mtx name="uni0042" width="600" lsb="105"/>
+    <mtx name="uni0043" width="600" lsb="105"/>
+    <mtx name="uni0044" width="600" lsb="105"/>
+    <mtx name="uni0045" width="600" lsb="105"/>
+    <mtx name="uni0046" width="600" lsb="105"/>
+    <mtx name="uni0047" width="600" lsb="105"/>
+    <mtx name="uni0048" width="600" lsb="105"/>
+    <mtx name="uni0049" width="600" lsb="105"/>
+    <mtx name="uni004A" width="600" lsb="105"/>
+    <mtx name="uni004B" width="600" lsb="105"/>
+    <mtx name="uni004C" width="600" lsb="105"/>
+    <mtx name="uni004D" width="600" lsb="105"/>
+    <mtx name="uni004E" width="600" lsb="105"/>
+    <mtx name="uni004F" width="600" lsb="105"/>
+    <mtx name="uni0050" width="600" lsb="105"/>
+    <mtx name="uni0051" width="600" lsb="105"/>
+    <mtx name="uni0052" width="600" lsb="105"/>
+    <mtx name="uni0053" width="600" lsb="105"/>
+    <mtx name="uni0054" width="600" lsb="105"/>
+    <mtx name="uni0055" width="600" lsb="105"/>
+    <mtx name="uni0056" width="600" lsb="105"/>
+    <mtx name="uni0057" width="600" lsb="105"/>
+    <mtx name="uni0058" width="600" lsb="105"/>
+    <mtx name="uni0059" width="600" lsb="105"/>
+    <mtx name="uni005A" width="600" lsb="105"/>
+    <mtx name="uni005B" width="600" lsb="105"/>
+    <mtx name="uni005C" width="600" lsb="105"/>
+    <mtx name="uni005D" width="600" lsb="105"/>
+    <mtx name="uni005E" width="600" lsb="105"/>
+    <mtx name="uni005F" width="600" lsb="105"/>
+    <mtx name="uni0060" width="600" lsb="105"/>
+    <mtx name="uni0061" width="600" lsb="105"/>
+    <mtx name="uni0062" width="600" lsb="105"/>
+    <mtx name="uni0063" width="600" lsb="105"/>
+    <mtx name="uni0064" width="600" lsb="105"/>
+    <mtx name="uni0066" width="600" lsb="105"/>
+    <mtx name="uni0067" width="600" lsb="105"/>
+    <mtx name="uni0069" width="600" lsb="105"/>
+    <mtx name="uni006A" width="600" lsb="105"/>
+    <mtx name="uni006B" width="600" lsb="105"/>
+    <mtx name="uni006C" width="600" lsb="105"/>
+    <mtx name="uni006D" width="600" lsb="105"/>
+    <mtx name="uni006F" width="600" lsb="105"/>
+    <mtx name="uni0070" width="600" lsb="105"/>
+    <mtx name="uni0071" width="600" lsb="105"/>
+    <mtx name="uni0073" width="600" lsb="105"/>
+    <mtx name="uni0076" width="600" lsb="105"/>
+    <mtx name="uni0077" width="600" lsb="105"/>
+    <mtx name="uni0078" width="600" lsb="105"/>
+    <mtx name="uni0079" width="600" lsb="105"/>
+    <mtx name="uni007A" width="600" lsb="105"/>
+    <mtx name="uni007B" width="600" lsb="105"/>
+    <mtx name="uni007C" width="600" lsb="105"/>
+    <mtx name="uni007D" width="600" lsb="105"/>
+    <mtx name="uni007E" width="600" lsb="105"/>
+    <mtx name="uni00A0" width="600" lsb="105"/>
+    <mtx name="uni00A1" width="600" lsb="105"/>
+    <mtx name="uni00A2" width="600" lsb="105"/>
+    <mtx name="uni00A3" width="600" lsb="105"/>
+    <mtx name="uni00A4" width="600" lsb="105"/>
+    <mtx name="uni00A5" width="600" lsb="105"/>
+    <mtx name="uni00A6" width="600" lsb="105"/>
+    <mtx name="uni00A7" width="600" lsb="105"/>
+    <mtx name="uni00A8" width="600" lsb="105"/>
+    <mtx name="uni00A9" width="600" lsb="105"/>
+    <mtx name="uni00AA" width="600" lsb="105"/>
+    <mtx name="uni00AB" width="600" lsb="105"/>
+    <mtx name="uni00AC" width="600" lsb="105"/>
+    <mtx name="uni00AD" width="600" lsb="105"/>
+    <mtx name="uni00AE" width="600" lsb="105"/>
+    <mtx name="uni00AF" width="600" lsb="105"/>
+    <mtx name="uni00B0" width="600" lsb="105"/>
+    <mtx name="uni00B1" width="600" lsb="105"/>
+    <mtx name="uni00B2" width="600" lsb="105"/>
+    <mtx name="uni00B3" width="600" lsb="105"/>
+    <mtx name="uni00B4" width="600" lsb="105"/>
+    <mtx name="uni00B5" width="600" lsb="105"/>
+    <mtx name="uni00B6" width="600" lsb="105"/>
+    <mtx name="uni00B7" width="600" lsb="105"/>
+    <mtx name="uni00B8" width="600" lsb="105"/>
+    <mtx name="uni00B9" width="600" lsb="105"/>
+    <mtx name="uni00BA" width="600" lsb="105"/>
+    <mtx name="uni00BB" width="600" lsb="105"/>
+    <mtx name="uni00BC" width="600" lsb="105"/>
+    <mtx name="uni00BD" width="600" lsb="105"/>
+    <mtx name="uni00BE" width="600" lsb="105"/>
+    <mtx name="uni00BF" width="600" lsb="105"/>
+    <mtx name="uni00C0" width="600" lsb="105"/>
+    <mtx name="uni00C1" width="600" lsb="105"/>
+    <mtx name="uni00C2" width="600" lsb="105"/>
+    <mtx name="uni00C3" width="600" lsb="105"/>
+    <mtx name="uni00C4" width="600" lsb="105"/>
+    <mtx name="uni00C5" width="600" lsb="105"/>
+    <mtx name="uni00C6" width="600" lsb="105"/>
+    <mtx name="uni00C7" width="600" lsb="105"/>
+    <mtx name="uni00C8" width="600" lsb="105"/>
+    <mtx name="uni00C9" width="600" lsb="105"/>
+    <mtx name="uni00CA" width="600" lsb="105"/>
+    <mtx name="uni00CB" width="600" lsb="105"/>
+    <mtx name="uni00CC" width="600" lsb="105"/>
+    <mtx name="uni00CD" width="600" lsb="105"/>
+    <mtx name="uni00CE" width="600" lsb="105"/>
+    <mtx name="uni00CF" width="600" lsb="105"/>
+    <mtx name="uni00D0" width="600" lsb="105"/>
+    <mtx name="uni00D1" width="600" lsb="105"/>
+    <mtx name="uni00D2" width="600" lsb="105"/>
+    <mtx name="uni00D3" width="600" lsb="105"/>
+    <mtx name="uni00D4" width="600" lsb="105"/>
+    <mtx name="uni00D5" width="600" lsb="105"/>
+    <mtx name="uni00D6" width="600" lsb="105"/>
+    <mtx name="uni00D7" width="600" lsb="105"/>
+    <mtx name="uni00D8" width="600" lsb="105"/>
+    <mtx name="uni00D9" width="600" lsb="105"/>
+    <mtx name="uni00DA" width="600" lsb="105"/>
+    <mtx name="uni00DB" width="600" lsb="105"/>
+    <mtx name="uni00DC" width="600" lsb="105"/>
+    <mtx name="uni00DD" width="600" lsb="105"/>
+    <mtx name="uni00DE" width="600" lsb="105"/>
+    <mtx name="uni00DF" width="600" lsb="105"/>
+    <mtx name="uni00E0" width="600" lsb="105"/>
+    <mtx name="uni00E1" width="600" lsb="105"/>
+    <mtx name="uni00E2" width="600" lsb="105"/>
+    <mtx name="uni00E3" width="600" lsb="105"/>
+    <mtx name="uni00E4" width="600" lsb="105"/>
+    <mtx name="uni00E5" width="600" lsb="105"/>
+    <mtx name="uni00E6" width="600" lsb="105"/>
+    <mtx name="uni00E7" width="600" lsb="105"/>
+    <mtx name="uni00E8" width="600" lsb="105"/>
+    <mtx name="uni00E9" width="600" lsb="105"/>
+    <mtx name="uni00EA" width="600" lsb="105"/>
+    <mtx name="uni00EB" width="600" lsb="105"/>
+    <mtx name="uni00EC" width="600" lsb="105"/>
+    <mtx name="uni00ED" width="600" lsb="105"/>
+    <mtx name="uni00EE" width="600" lsb="105"/>
+    <mtx name="uni00EF" width="600" lsb="105"/>
+    <mtx name="uni00F0" width="600" lsb="105"/>
+    <mtx name="uni00F1" width="600" lsb="105"/>
+    <mtx name="uni00F2" width="600" lsb="105"/>
+    <mtx name="uni00F3" width="600" lsb="105"/>
+    <mtx name="uni00F4" width="600" lsb="105"/>
+    <mtx name="uni00F5" width="600" lsb="105"/>
+    <mtx name="uni00F6" width="600" lsb="105"/>
+    <mtx name="uni00F7" width="600" lsb="105"/>
+    <mtx name="uni00F8" width="600" lsb="105"/>
+    <mtx name="uni00F9" width="600" lsb="105"/>
+    <mtx name="uni00FA" width="600" lsb="105"/>
+    <mtx name="uni00FB" width="600" lsb="105"/>
+    <mtx name="uni00FC" width="600" lsb="105"/>
+    <mtx name="uni00FD" width="600" lsb="105"/>
+    <mtx name="uni00FE" width="600" lsb="105"/>
+    <mtx name="uni00FF" width="600" lsb="105"/>
+  </hmtx>
+
+  <cmap>
+    <tableVersion version="0"/>
+    <cmap_format_4 platformID="0" platEncID="3" language="0">
+      <map code="0x20" name="space"/><!-- SPACE -->
+      <map code="0x21" name="uni0021"/><!-- EXCLAMATION MARK -->
+      <map code="0x22" name="uni0022"/><!-- QUOTATION MARK -->
+      <map code="0x23" name="uni0023"/><!-- NUMBER SIGN -->
+      <map code="0x24" name="uni0024"/><!-- DOLLAR SIGN -->
+      <map code="0x25" name="uni0025"/><!-- PERCENT SIGN -->
+      <map code="0x26" name="uni0026"/><!-- AMPERSAND -->
+      <map code="0x27" name="uni0027"/><!-- APOSTROPHE -->
+      <map code="0x28" name="uni0028"/><!-- LEFT PARENTHESIS -->
+      <map code="0x29" name="uni0029"/><!-- RIGHT PARENTHESIS -->
+      <map code="0x2a" name="asterisk"/><!-- ASTERISK -->
+      <map code="0x2b" name="uni002B"/><!-- PLUS SIGN -->
+      <map code="0x2c" name="uni002C"/><!-- COMMA -->
+      <map code="0x2d" name="uni002D"/><!-- HYPHEN-MINUS -->
+      <map code="0x2e" name="uni002E"/><!-- FULL STOP -->
+      <map code="0x2f" name="uni002F"/><!-- SOLIDUS -->
+      <map code="0x30" name="uni0030"/><!-- DIGIT ZERO -->
+      <map code="0x31" name="uni0031"/><!-- DIGIT ONE -->
+      <map code="0x32" name="mask2"/><!-- DIGIT TWO -->
+      <map code="0x33" name="uni0033"/><!-- DIGIT THREE -->
+      <map code="0x34" name="uni0034"/><!-- DIGIT FOUR -->
+      <map code="0x35" name="uni0035"/><!-- DIGIT FIVE -->
+      <map code="0x36" name="uni0036"/><!-- DIGIT SIX -->
+      <map code="0x37" name="uni0037"/><!-- DIGIT SEVEN -->
+      <map code="0x38" name="uni0038"/><!-- DIGIT EIGHT -->
+      <map code="0x39" name="uni0039"/><!-- DIGIT NINE -->
+      <map code="0x3a" name="uni003A"/><!-- COLON -->
+      <map code="0x3b" name="uni003B"/><!-- SEMICOLON -->
+      <map code="0x3c" name="uni003C"/><!-- LESS-THAN SIGN -->
+      <map code="0x3d" name="uni003D"/><!-- EQUALS SIGN -->
+      <map code="0x3e" name="uni003E"/><!-- GREATER-THAN SIGN -->
+      <map code="0x3f" name="uni003F"/><!-- QUESTION MARK -->
+      <map code="0x40" name="uni0040"/><!-- COMMERCIAL AT -->
+      <map code="0x41" name="uni0041"/><!-- LATIN CAPITAL LETTER A -->
+      <map code="0x42" name="uni0042"/><!-- LATIN CAPITAL LETTER B -->
+      <map code="0x43" name="uni0043"/><!-- LATIN CAPITAL LETTER C -->
+      <map code="0x44" name="uni0044"/><!-- LATIN CAPITAL LETTER D -->
+      <map code="0x45" name="uni0045"/><!-- LATIN CAPITAL LETTER E -->
+      <map code="0x46" name="uni0046"/><!-- LATIN CAPITAL LETTER F -->
+      <map code="0x47" name="uni0047"/><!-- LATIN CAPITAL LETTER G -->
+      <map code="0x48" name="uni0048"/><!-- LATIN CAPITAL LETTER H -->
+      <map code="0x49" name="uni0049"/><!-- LATIN CAPITAL LETTER I -->
+      <map code="0x4a" name="uni004A"/><!-- LATIN CAPITAL LETTER J -->
+      <map code="0x4b" name="uni004B"/><!-- LATIN CAPITAL LETTER K -->
+      <map code="0x4c" name="uni004C"/><!-- LATIN CAPITAL LETTER L -->
+      <map code="0x4d" name="uni004D"/><!-- LATIN CAPITAL LETTER M -->
+      <map code="0x4e" name="uni004E"/><!-- LATIN CAPITAL LETTER N -->
+      <map code="0x4f" name="uni004F"/><!-- LATIN CAPITAL LETTER O -->
+      <map code="0x50" name="uni0050"/><!-- LATIN CAPITAL LETTER P -->
+      <map code="0x51" name="uni0051"/><!-- LATIN CAPITAL LETTER Q -->
+      <map code="0x52" name="uni0052"/><!-- LATIN CAPITAL LETTER R -->
+      <map code="0x53" name="uni0053"/><!-- LATIN CAPITAL LETTER S -->
+      <map code="0x54" name="uni0054"/><!-- LATIN CAPITAL LETTER T -->
+      <map code="0x55" name="uni0055"/><!-- LATIN CAPITAL LETTER U -->
+      <map code="0x56" name="uni0056"/><!-- LATIN CAPITAL LETTER V -->
+      <map code="0x57" name="uni0057"/><!-- LATIN CAPITAL LETTER W -->
+      <map code="0x58" name="uni0058"/><!-- LATIN CAPITAL LETTER X -->
+      <map code="0x59" name="uni0059"/><!-- LATIN CAPITAL LETTER Y -->
+      <map code="0x5a" name="uni005A"/><!-- LATIN CAPITAL LETTER Z -->
+      <map code="0x5b" name="uni005B"/><!-- LEFT SQUARE BRACKET -->
+      <map code="0x5c" name="uni005C"/><!-- REVERSE SOLIDUS -->
+      <map code="0x5d" name="uni005D"/><!-- RIGHT SQUARE BRACKET -->
+      <map code="0x5e" name="uni005E"/><!-- CIRCUMFLEX ACCENT -->
+      <map code="0x5f" name="uni005F"/><!-- LOW LINE -->
+      <map code="0x60" name="uni0060"/><!-- GRAVE ACCENT -->
+      <map code="0x61" name="uni0061"/><!-- LATIN SMALL LETTER A -->
+      <map code="0x62" name="uni0062"/><!-- LATIN SMALL LETTER B -->
+      <map code="0x63" name="uni0063"/><!-- LATIN SMALL LETTER C -->
+      <map code="0x64" name="uni0064"/><!-- LATIN SMALL LETTER D -->
+      <map code="0x65" name="maske"/><!-- LATIN SMALL LETTER E -->
+      <map code="0x66" name="uni0066"/><!-- LATIN SMALL LETTER F -->
+      <map code="0x67" name="uni0067"/><!-- LATIN SMALL LETTER G -->
+      <map code="0x68" name="maskh"/><!-- LATIN SMALL LETTER H -->
+      <map code="0x69" name="uni0069"/><!-- LATIN SMALL LETTER I -->
+      <map code="0x6a" name="uni006A"/><!-- LATIN SMALL LETTER J -->
+      <map code="0x6b" name="uni006B"/><!-- LATIN SMALL LETTER K -->
+      <map code="0x6c" name="uni006C"/><!-- LATIN SMALL LETTER L -->
+      <map code="0x6d" name="uni006D"/><!-- LATIN SMALL LETTER M -->
+      <map code="0x6e" name="maskn"/><!-- LATIN SMALL LETTER N -->
+      <map code="0x6f" name="uni006F"/><!-- LATIN SMALL LETTER O -->
+      <map code="0x70" name="uni0070"/><!-- LATIN SMALL LETTER P -->
+      <map code="0x71" name="uni0071"/><!-- LATIN SMALL LETTER Q -->
+      <map code="0x72" name="maskr"/><!-- LATIN SMALL LETTER R -->
+      <map code="0x73" name="uni0073"/><!-- LATIN SMALL LETTER S -->
+      <map code="0x74" name="maskt"/><!-- LATIN SMALL LETTER T -->
+      <map code="0x75" name="masku"/><!-- LATIN SMALL LETTER U -->
+      <map code="0x76" name="uni0076"/><!-- LATIN SMALL LETTER V -->
+      <map code="0x77" name="uni0077"/><!-- LATIN SMALL LETTER W -->
+      <map code="0x78" name="uni0078"/><!-- LATIN SMALL LETTER X -->
+      <map code="0x79" name="uni0079"/><!-- LATIN SMALL LETTER Y -->
+      <map code="0x7a" name="uni007A"/><!-- LATIN SMALL LETTER Z -->
+      <map code="0x7b" name="uni007B"/><!-- LEFT CURLY BRACKET -->
+      <map code="0x7c" name="uni007C"/><!-- VERTICAL LINE -->
+      <map code="0x7d" name="uni007D"/><!-- RIGHT CURLY BRACKET -->
+      <map code="0x7e" name="uni007E"/><!-- TILDE -->
+      <map code="0xa0" name="uni00A0"/><!-- NO-BREAK SPACE -->
+      <map code="0xa1" name="uni00A1"/><!-- INVERTED EXCLAMATION MARK -->
+      <map code="0xa2" name="uni00A2"/><!-- CENT SIGN -->
+      <map code="0xa3" name="uni00A3"/><!-- POUND SIGN -->
+      <map code="0xa4" name="uni00A4"/><!-- CURRENCY SIGN -->
+      <map code="0xa5" name="uni00A5"/><!-- YEN SIGN -->
+      <map code="0xa6" name="uni00A6"/><!-- BROKEN BAR -->
+      <map code="0xa7" name="uni00A7"/><!-- SECTION SIGN -->
+      <map code="0xa8" name="uni00A8"/><!-- DIAERESIS -->
+      <map code="0xa9" name="uni00A9"/><!-- COPYRIGHT SIGN -->
+      <map code="0xaa" name="uni00AA"/><!-- FEMININE ORDINAL INDICATOR -->
+      <map code="0xab" name="uni00AB"/><!-- LEFT-POINTING DOUBLE ANGLE QUOTATION MARK -->
+      <map code="0xac" name="uni00AC"/><!-- NOT SIGN -->
+      <map code="0xad" name="uni00AD"/><!-- SOFT HYPHEN -->
+      <map code="0xae" name="uni00AE"/><!-- REGISTERED SIGN -->
+      <map code="0xaf" name="uni00AF"/><!-- MACRON -->
+      <map code="0xb0" name="uni00B0"/><!-- DEGREE SIGN -->
+      <map code="0xb1" name="uni00B1"/><!-- PLUS-MINUS SIGN -->
+      <map code="0xb2" name="uni00B2"/><!-- SUPERSCRIPT TWO -->
+      <map code="0xb3" name="uni00B3"/><!-- SUPERSCRIPT THREE -->
+      <map code="0xb4" name="uni00B4"/><!-- ACUTE ACCENT -->
+      <map code="0xb5" name="uni00B5"/><!-- MICRO SIGN -->
+      <map code="0xb6" name="uni00B6"/><!-- PILCROW SIGN -->
+      <map code="0xb7" name="uni00B7"/><!-- MIDDLE DOT -->
+      <map code="0xb8" name="uni00B8"/><!-- CEDILLA -->
+      <map code="0xb9" name="uni00B9"/><!-- SUPERSCRIPT ONE -->
+      <map code="0xba" name="uni00BA"/><!-- MASCULINE ORDINAL INDICATOR -->
+      <map code="0xbb" name="uni00BB"/><!-- RIGHT-POINTING DOUBLE ANGLE QUOTATION MARK -->
+      <map code="0xbc" name="uni00BC"/><!-- VULGAR FRACTION ONE QUARTER -->
+      <map code="0xbd" name="uni00BD"/><!-- VULGAR FRACTION ONE HALF -->
+      <map code="0xbe" name="uni00BE"/><!-- VULGAR FRACTION THREE QUARTERS -->
+      <map code="0xbf" name="uni00BF"/><!-- INVERTED QUESTION MARK -->
+      <map code="0xc0" name="uni00C0"/><!-- LATIN CAPITAL LETTER A WITH GRAVE -->
+      <map code="0xc1" name="uni00C1"/><!-- LATIN CAPITAL LETTER A WITH ACUTE -->
+      <map code="0xc2" name="uni00C2"/><!-- LATIN CAPITAL LETTER A WITH CIRCUMFLEX -->
+      <map code="0xc3" name="uni00C3"/><!-- LATIN CAPITAL LETTER A WITH TILDE -->
+      <map code="0xc4" name="uni00C4"/><!-- LATIN CAPITAL LETTER A WITH DIAERESIS -->
+      <map code="0xc5" name="uni00C5"/><!-- LATIN CAPITAL LETTER A WITH RING ABOVE -->
+      <map code="0xc6" name="uni00C6"/><!-- LATIN CAPITAL LETTER AE -->
+      <map code="0xc7" name="uni00C7"/><!-- LATIN CAPITAL LETTER C WITH CEDILLA -->
+      <map code="0xc8" name="uni00C8"/><!-- LATIN CAPITAL LETTER E WITH GRAVE -->
+      <map code="0xc9" name="uni00C9"/><!-- LATIN CAPITAL LETTER E WITH ACUTE -->
+      <map code="0xca" name="uni00CA"/><!-- LATIN CAPITAL LETTER E WITH CIRCUMFLEX -->
+      <map code="0xcb" name="uni00CB"/><!-- LATIN CAPITAL LETTER E WITH DIAERESIS -->
+      <map code="0xcc" name="uni00CC"/><!-- LATIN CAPITAL LETTER I WITH GRAVE -->
+      <map code="0xcd" name="uni00CD"/><!-- LATIN CAPITAL LETTER I WITH ACUTE -->
+      <map code="0xce" name="uni00CE"/><!-- LATIN CAPITAL LETTER I WITH CIRCUMFLEX -->
+      <map code="0xcf" name="uni00CF"/><!-- LATIN CAPITAL LETTER I WITH DIAERESIS -->
+      <map code="0xd0" name="uni00D0"/><!-- LATIN CAPITAL LETTER ETH -->
+      <map code="0xd1" name="uni00D1"/><!-- LATIN CAPITAL LETTER N WITH TILDE -->
+      <map code="0xd2" name="uni00D2"/><!-- LATIN CAPITAL LETTER O WITH GRAVE -->
+      <map code="0xd3" name="uni00D3"/><!-- LATIN CAPITAL LETTER O WITH ACUTE -->
+      <map code="0xd4" name="uni00D4"/><!-- LATIN CAPITAL LETTER O WITH CIRCUMFLEX -->
+      <map code="0xd5" name="uni00D5"/><!-- LATIN CAPITAL LETTER O WITH TILDE -->
+      <map code="0xd6" name="uni00D6"/><!-- LATIN CAPITAL LETTER O WITH DIAERESIS -->
+      <map code="0xd7" name="uni00D7"/><!-- MULTIPLICATION SIGN -->
+      <map code="0xd8" name="uni00D8"/><!-- LATIN CAPITAL LETTER O WITH STROKE -->
+      <map code="0xd9" name="uni00D9"/><!-- LATIN CAPITAL LETTER U WITH GRAVE -->
+      <map code="0xda" name="uni00DA"/><!-- LATIN CAPITAL LETTER U WITH ACUTE -->
+      <map code="0xdb" name="uni00DB"/><!-- LATIN CAPITAL LETTER U WITH CIRCUMFLEX -->
+      <map code="0xdc" name="uni00DC"/><!-- LATIN CAPITAL LETTER U WITH DIAERESIS -->
+      <map code="0xdd" name="uni00DD"/><!-- LATIN CAPITAL LETTER Y WITH ACUTE -->
+      <map code="0xde" name="uni00DE"/><!-- LATIN CAPITAL LETTER THORN -->
+      <map code="0xdf" name="uni00DF"/><!-- LATIN SMALL LETTER SHARP S -->
+      <map code="0xe0" name="uni00E0"/><!-- LATIN SMALL LETTER A WITH GRAVE -->
+      <map code="0xe1" name="uni00E1"/><!-- LATIN SMALL LETTER A WITH ACUTE -->
+      <map code="0xe2" name="uni00E2"/><!-- LATIN SMALL LETTER A WITH CIRCUMFLEX -->
+      <map code="0xe3" name="uni00E3"/><!-- LATIN SMALL LETTER A WITH TILDE -->
+      <map code="0xe4" name="uni00E4"/><!-- LATIN SMALL LETTER A WITH DIAERESIS -->
+      <map code="0xe5" name="uni00E5"/><!-- LATIN SMALL LETTER A WITH RING ABOVE -->
+      <map code="0xe6" name="uni00E6"/><!-- LATIN SMALL LETTER AE -->
+      <map code="0xe7" name="uni00E7"/><!-- LATIN SMALL LETTER C WITH CEDILLA -->
+      <map code="0xe8" name="uni00E8"/><!-- LATIN SMALL LETTER E WITH GRAVE -->
+      <map code="0xe9" name="uni00E9"/><!-- LATIN SMALL LETTER E WITH ACUTE -->
+      <map code="0xea" name="uni00EA"/><!-- LATIN SMALL LETTER E WITH CIRCUMFLEX -->
+      <map code="0xeb" name="uni00EB"/><!-- LATIN SMALL LETTER E WITH DIAERESIS -->
+      <map code="0xec" name="uni00EC"/><!-- LATIN SMALL LETTER I WITH GRAVE -->
+      <map code="0xed" name="uni00ED"/><!-- LATIN SMALL LETTER I WITH ACUTE -->
+      <map code="0xee" name="uni00EE"/><!-- LATIN SMALL LETTER I WITH CIRCUMFLEX -->
+      <map code="0xef" name="uni00EF"/><!-- LATIN SMALL LETTER I WITH DIAERESIS -->
+      <map code="0xf0" name="uni00F0"/><!-- LATIN SMALL LETTER ETH -->
+      <map code="0xf1" name="uni00F1"/><!-- LATIN SMALL LETTER N WITH TILDE -->
+      <map code="0xf2" name="uni00F2"/><!-- LATIN SMALL LETTER O WITH GRAVE -->
+      <map code="0xf3" name="uni00F3"/><!-- LATIN SMALL LETTER O WITH ACUTE -->
+      <map code="0xf4" name="uni00F4"/><!-- LATIN SMALL LETTER O WITH CIRCUMFLEX -->
+      <map code="0xf5" name="uni00F5"/><!-- LATIN SMALL LETTER O WITH TILDE -->
+      <map code="0xf6" name="uni00F6"/><!-- LATIN SMALL LETTER O WITH DIAERESIS -->
+      <map code="0xf7" name="uni00F7"/><!-- DIVISION SIGN -->
+      <map code="0xf8" name="uni00F8"/><!-- LATIN SMALL LETTER O WITH STROKE -->
+      <map code="0xf9" name="uni00F9"/><!-- LATIN SMALL LETTER U WITH GRAVE -->
+      <map code="0xfa" name="uni00FA"/><!-- LATIN SMALL LETTER U WITH ACUTE -->
+      <map code="0xfb" name="uni00FB"/><!-- LATIN SMALL LETTER U WITH CIRCUMFLEX -->
+      <map code="0xfc" name="uni00FC"/><!-- LATIN SMALL LETTER U WITH DIAERESIS -->
+      <map code="0xfd" name="uni00FD"/><!-- LATIN SMALL LETTER Y WITH ACUTE -->
+      <map code="0xfe" name="uni00FE"/><!-- LATIN SMALL LETTER THORN -->
+      <map code="0xff" name="uni00FF"/><!-- LATIN SMALL LETTER Y WITH DIAERESIS -->
+    </cmap_format_4>
+    <cmap_format_4 platformID="3" platEncID="1" language="0">
+      <map code="0x20" name="space"/><!-- SPACE -->
+      <map code="0x21" name="uni0021"/><!-- EXCLAMATION MARK -->
+      <map code="0x22" name="uni0022"/><!-- QUOTATION MARK -->
+      <map code="0x23" name="uni0023"/><!-- NUMBER SIGN -->
+      <map code="0x24" name="uni0024"/><!-- DOLLAR SIGN -->
+      <map code="0x25" name="uni0025"/><!-- PERCENT SIGN -->
+      <map code="0x26" name="uni0026"/><!-- AMPERSAND -->
+      <map code="0x27" name="uni0027"/><!-- APOSTROPHE -->
+      <map code="0x28" name="uni0028"/><!-- LEFT PARENTHESIS -->
+      <map code="0x29" name="uni0029"/><!-- RIGHT PARENTHESIS -->
+      <map code="0x2a" name="asterisk"/><!-- ASTERISK -->
+      <map code="0x2b" name="uni002B"/><!-- PLUS SIGN -->
+      <map code="0x2c" name="uni002C"/><!-- COMMA -->
+      <map code="0x2d" name="uni002D"/><!-- HYPHEN-MINUS -->
+      <map code="0x2e" name="uni002E"/><!-- FULL STOP -->
+      <map code="0x2f" name="uni002F"/><!-- SOLIDUS -->
+      <map code="0x30" name="uni0030"/><!-- DIGIT ZERO -->
+      <map code="0x31" name="uni0031"/><!-- DIGIT ONE -->
+      <map code="0x32" name="mask2"/><!-- DIGIT TWO -->
+      <map code="0x33" name="uni0033"/><!-- DIGIT THREE -->
+      <map code="0x34" name="uni0034"/><!-- DIGIT FOUR -->
+      <map code="0x35" name="uni0035"/><!-- DIGIT FIVE -->
+      <map code="0x36" name="uni0036"/><!-- DIGIT SIX -->
+      <map code="0x37" name="uni0037"/><!-- DIGIT SEVEN -->
+      <map code="0x38" name="uni0038"/><!-- DIGIT EIGHT -->
+      <map code="0x39" name="uni0039"/><!-- DIGIT NINE -->
+      <map code="0x3a" name="uni003A"/><!-- COLON -->
+      <map code="0x3b" name="uni003B"/><!-- SEMICOLON -->
+      <map code="0x3c" name="uni003C"/><!-- LESS-THAN SIGN -->
+      <map code="0x3d" name="uni003D"/><!-- EQUALS SIGN -->
+      <map code="0x3e" name="uni003E"/><!-- GREATER-THAN SIGN -->
+      <map code="0x3f" name="uni003F"/><!-- QUESTION MARK -->
+      <map code="0x40" name="uni0040"/><!-- COMMERCIAL AT -->
+      <map code="0x41" name="uni0041"/><!-- LATIN CAPITAL LETTER A -->
+      <map code="0x42" name="uni0042"/><!-- LATIN CAPITAL LETTER B -->
+      <map code="0x43" name="uni0043"/><!-- LATIN CAPITAL LETTER C -->
+      <map code="0x44" name="uni0044"/><!-- LATIN CAPITAL LETTER D -->
+      <map code="0x45" name="uni0045"/><!-- LATIN CAPITAL LETTER E -->
+      <map code="0x46" name="uni0046"/><!-- LATIN CAPITAL LETTER F -->
+      <map code="0x47" name="uni0047"/><!-- LATIN CAPITAL LETTER G -->
+      <map code="0x48" name="uni0048"/><!-- LATIN CAPITAL LETTER H -->
+      <map code="0x49" name="uni0049"/><!-- LATIN CAPITAL LETTER I -->
+      <map code="0x4a" name="uni004A"/><!-- LATIN CAPITAL LETTER J -->
+      <map code="0x4b" name="uni004B"/><!-- LATIN CAPITAL LETTER K -->
+      <map code="0x4c" name="uni004C"/><!-- LATIN CAPITAL LETTER L -->
+      <map code="0x4d" name="uni004D"/><!-- LATIN CAPITAL LETTER M -->
+      <map code="0x4e" name="uni004E"/><!-- LATIN CAPITAL LETTER N -->
+      <map code="0x4f" name="uni004F"/><!-- LATIN CAPITAL LETTER O -->
+      <map code="0x50" name="uni0050"/><!-- LATIN CAPITAL LETTER P -->
+      <map code="0x51" name="uni0051"/><!-- LATIN CAPITAL LETTER Q -->
+      <map code="0x52" name="uni0052"/><!-- LATIN CAPITAL LETTER R -->
+      <map code="0x53" name="uni0053"/><!-- LATIN CAPITAL LETTER S -->
+      <map code="0x54" name="uni0054"/><!-- LATIN CAPITAL LETTER T -->
+      <map code="0x55" name="uni0055"/><!-- LATIN CAPITAL LETTER U -->
+      <map code="0x56" name="uni0056"/><!-- LATIN CAPITAL LETTER V -->
+      <map code="0x57" name="uni0057"/><!-- LATIN CAPITAL LETTER W -->
+      <map code="0x58" name="uni0058"/><!-- LATIN CAPITAL LETTER X -->
+      <map code="0x59" name="uni0059"/><!-- LATIN CAPITAL LETTER Y -->
+      <map code="0x5a" name="uni005A"/><!-- LATIN CAPITAL LETTER Z -->
+      <map code="0x5b" name="uni005B"/><!-- LEFT SQUARE BRACKET -->
+      <map code="0x5c" name="uni005C"/><!-- REVERSE SOLIDUS -->
+      <map code="0x5d" name="uni005D"/><!-- RIGHT SQUARE BRACKET -->
+      <map code="0x5e" name="uni005E"/><!-- CIRCUMFLEX ACCENT -->
+      <map code="0x5f" name="uni005F"/><!-- LOW LINE -->
+      <map code="0x60" name="uni0060"/><!-- GRAVE ACCENT -->
+      <map code="0x61" name="uni0061"/><!-- LATIN SMALL LETTER A -->
+      <map code="0x62" name="uni0062"/><!-- LATIN SMALL LETTER B -->
+      <map code="0x63" name="uni0063"/><!-- LATIN SMALL LETTER C -->
+      <map code="0x64" name="uni0064"/><!-- LATIN SMALL LETTER D -->
+      <map code="0x65" name="maske"/><!-- LATIN SMALL LETTER E -->
+      <map code="0x66" name="uni0066"/><!-- LATIN SMALL LETTER F -->
+      <map code="0x67" name="uni0067"/><!-- LATIN SMALL LETTER G -->
+      <map code="0x68" name="maskh"/><!-- LATIN SMALL LETTER H -->
+      <map code="0x69" name="uni0069"/><!-- LATIN SMALL LETTER I -->
+      <map code="0x6a" name="uni006A"/><!-- LATIN SMALL LETTER J -->
+      <map code="0x6b" name="uni006B"/><!-- LATIN SMALL LETTER K -->
+      <map code="0x6c" name="uni006C"/><!-- LATIN SMALL LETTER L -->
+      <map code="0x6d" name="uni006D"/><!-- LATIN SMALL LETTER M -->
+      <map code="0x6e" name="maskn"/><!-- LATIN SMALL LETTER N -->
+      <map code="0x6f" name="uni006F"/><!-- LATIN SMALL LETTER O -->
+      <map code="0x70" name="uni0070"/><!-- LATIN SMALL LETTER P -->
+      <map code="0x71" name="uni0071"/><!-- LATIN SMALL LETTER Q -->
+      <map code="0x72" name="maskr"/><!-- LATIN SMALL LETTER R -->
+      <map code="0x73" name="uni0073"/><!-- LATIN SMALL LETTER S -->
+      <map code="0x74" name="maskt"/><!-- LATIN SMALL LETTER T -->
+      <map code="0x75" name="masku"/><!-- LATIN SMALL LETTER U -->
+      <map code="0x76" name="uni0076"/><!-- LATIN SMALL LETTER V -->
+      <map code="0x77" name="uni0077"/><!-- LATIN SMALL LETTER W -->
+      <map code="0x78" name="uni0078"/><!-- LATIN SMALL LETTER X -->
+      <map code="0x79" name="uni0079"/><!-- LATIN SMALL LETTER Y -->
+      <map code="0x7a" name="uni007A"/><!-- LATIN SMALL LETTER Z -->
+      <map code="0x7b" name="uni007B"/><!-- LEFT CURLY BRACKET -->
+      <map code="0x7c" name="uni007C"/><!-- VERTICAL LINE -->
+      <map code="0x7d" name="uni007D"/><!-- RIGHT CURLY BRACKET -->
+      <map code="0x7e" name="uni007E"/><!-- TILDE -->
+      <map code="0xa0" name="uni00A0"/><!-- NO-BREAK SPACE -->
+      <map code="0xa1" name="uni00A1"/><!-- INVERTED EXCLAMATION MARK -->
+      <map code="0xa2" name="uni00A2"/><!-- CENT SIGN -->
+      <map code="0xa3" name="uni00A3"/><!-- POUND SIGN -->
+      <map code="0xa4" name="uni00A4"/><!-- CURRENCY SIGN -->
+      <map code="0xa5" name="uni00A5"/><!-- YEN SIGN -->
+      <map code="0xa6" name="uni00A6"/><!-- BROKEN BAR -->
+      <map code="0xa7" name="uni00A7"/><!-- SECTION SIGN -->
+      <map code="0xa8" name="uni00A8"/><!-- DIAERESIS -->
+      <map code="0xa9" name="uni00A9"/><!-- COPYRIGHT SIGN -->
+      <map code="0xaa" name="uni00AA"/><!-- FEMININE ORDINAL INDICATOR -->
+      <map code="0xab" name="uni00AB"/><!-- LEFT-POINTING DOUBLE ANGLE QUOTATION MARK -->
+      <map code="0xac" name="uni00AC"/><!-- NOT SIGN -->
+      <map code="0xad" name="uni00AD"/><!-- SOFT HYPHEN -->
+      <map code="0xae" name="uni00AE"/><!-- REGISTERED SIGN -->
+      <map code="0xaf" name="uni00AF"/><!-- MACRON -->
+      <map code="0xb0" name="uni00B0"/><!-- DEGREE SIGN -->
+      <map code="0xb1" name="uni00B1"/><!-- PLUS-MINUS SIGN -->
+      <map code="0xb2" name="uni00B2"/><!-- SUPERSCRIPT TWO -->
+      <map code="0xb3" name="uni00B3"/><!-- SUPERSCRIPT THREE -->
+      <map code="0xb4" name="uni00B4"/><!-- ACUTE ACCENT -->
+      <map code="0xb5" name="uni00B5"/><!-- MICRO SIGN -->
+      <map code="0xb6" name="uni00B6"/><!-- PILCROW SIGN -->
+      <map code="0xb7" name="uni00B7"/><!-- MIDDLE DOT -->
+      <map code="0xb8" name="uni00B8"/><!-- CEDILLA -->
+      <map code="0xb9" name="uni00B9"/><!-- SUPERSCRIPT ONE -->
+      <map code="0xba" name="uni00BA"/><!-- MASCULINE ORDINAL INDICATOR -->
+      <map code="0xbb" name="uni00BB"/><!-- RIGHT-POINTING DOUBLE ANGLE QUOTATION MARK -->
+      <map code="0xbc" name="uni00BC"/><!-- VULGAR FRACTION ONE QUARTER -->
+      <map code="0xbd" name="uni00BD"/><!-- VULGAR FRACTION ONE HALF -->
+      <map code="0xbe" name="uni00BE"/><!-- VULGAR FRACTION THREE QUARTERS -->
+      <map code="0xbf" name="uni00BF"/><!-- INVERTED QUESTION MARK -->
+      <map code="0xc0" name="uni00C0"/><!-- LATIN CAPITAL LETTER A WITH GRAVE -->
+      <map code="0xc1" name="uni00C1"/><!-- LATIN CAPITAL LETTER A WITH ACUTE -->
+      <map code="0xc2" name="uni00C2"/><!-- LATIN CAPITAL LETTER A WITH CIRCUMFLEX -->
+      <map code="0xc3" name="uni00C3"/><!-- LATIN CAPITAL LETTER A WITH TILDE -->
+      <map code="0xc4" name="uni00C4"/><!-- LATIN CAPITAL LETTER A WITH DIAERESIS -->
+      <map code="0xc5" name="uni00C5"/><!-- LATIN CAPITAL LETTER A WITH RING ABOVE -->
+      <map code="0xc6" name="uni00C6"/><!-- LATIN CAPITAL LETTER AE -->
+      <map code="0xc7" name="uni00C7"/><!-- LATIN CAPITAL LETTER C WITH CEDILLA -->
+      <map code="0xc8" name="uni00C8"/><!-- LATIN CAPITAL LETTER E WITH GRAVE -->
+      <map code="0xc9" name="uni00C9"/><!-- LATIN CAPITAL LETTER E WITH ACUTE -->
+      <map code="0xca" name="uni00CA"/><!-- LATIN CAPITAL LETTER E WITH CIRCUMFLEX -->
+      <map code="0xcb" name="uni00CB"/><!-- LATIN CAPITAL LETTER E WITH DIAERESIS -->
+      <map code="0xcc" name="uni00CC"/><!-- LATIN CAPITAL LETTER I WITH GRAVE -->
+      <map code="0xcd" name="uni00CD"/><!-- LATIN CAPITAL LETTER I WITH ACUTE -->
+      <map code="0xce" name="uni00CE"/><!-- LATIN CAPITAL LETTER I WITH CIRCUMFLEX -->
+      <map code="0xcf" name="uni00CF"/><!-- LATIN CAPITAL LETTER I WITH DIAERESIS -->
+      <map code="0xd0" name="uni00D0"/><!-- LATIN CAPITAL LETTER ETH -->
+      <map code="0xd1" name="uni00D1"/><!-- LATIN CAPITAL LETTER N WITH TILDE -->
+      <map code="0xd2" name="uni00D2"/><!-- LATIN CAPITAL LETTER O WITH GRAVE -->
+      <map code="0xd3" name="uni00D3"/><!-- LATIN CAPITAL LETTER O WITH ACUTE -->
+      <map code="0xd4" name="uni00D4"/><!-- LATIN CAPITAL LETTER O WITH CIRCUMFLEX -->
+      <map code="0xd5" name="uni00D5"/><!-- LATIN CAPITAL LETTER O WITH TILDE -->
+      <map code="0xd6" name="uni00D6"/><!-- LATIN CAPITAL LETTER O WITH DIAERESIS -->
+      <map code="0xd7" name="uni00D7"/><!-- MULTIPLICATION SIGN -->
+      <map code="0xd8" name="uni00D8"/><!-- LATIN CAPITAL LETTER O WITH STROKE -->
+      <map code="0xd9" name="uni00D9"/><!-- LATIN CAPITAL LETTER U WITH GRAVE -->
+      <map code="0xda" name="uni00DA"/><!-- LATIN CAPITAL LETTER U WITH ACUTE -->
+      <map code="0xdb" name="uni00DB"/><!-- LATIN CAPITAL LETTER U WITH CIRCUMFLEX -->
+      <map code="0xdc" name="uni00DC"/><!-- LATIN CAPITAL LETTER U WITH DIAERESIS -->
+      <map code="0xdd" name="uni00DD"/><!-- LATIN CAPITAL LETTER Y WITH ACUTE -->
+      <map code="0xde" name="uni00DE"/><!-- LATIN CAPITAL LETTER THORN -->
+      <map code="0xdf" name="uni00DF"/><!-- LATIN SMALL LETTER SHARP S -->
+      <map code="0xe0" name="uni00E0"/><!-- LATIN SMALL LETTER A WITH GRAVE -->
+      <map code="0xe1" name="uni00E1"/><!-- LATIN SMALL LETTER A WITH ACUTE -->
+      <map code="0xe2" name="uni00E2"/><!-- LATIN SMALL LETTER A WITH CIRCUMFLEX -->
+      <map code="0xe3" name="uni00E3"/><!-- LATIN SMALL LETTER A WITH TILDE -->
+      <map code="0xe4" name="uni00E4"/><!-- LATIN SMALL LETTER A WITH DIAERESIS -->
+      <map code="0xe5" name="uni00E5"/><!-- LATIN SMALL LETTER A WITH RING ABOVE -->
+      <map code="0xe6" name="uni00E6"/><!-- LATIN SMALL LETTER AE -->
+      <map code="0xe7" name="uni00E7"/><!-- LATIN SMALL LETTER C WITH CEDILLA -->
+      <map code="0xe8" name="uni00E8"/><!-- LATIN SMALL LETTER E WITH GRAVE -->
+      <map code="0xe9" name="uni00E9"/><!-- LATIN SMALL LETTER E WITH ACUTE -->
+      <map code="0xea" name="uni00EA"/><!-- LATIN SMALL LETTER E WITH CIRCUMFLEX -->
+      <map code="0xeb" name="uni00EB"/><!-- LATIN SMALL LETTER E WITH DIAERESIS -->
+      <map code="0xec" name="uni00EC"/><!-- LATIN SMALL LETTER I WITH GRAVE -->
+      <map code="0xed" name="uni00ED"/><!-- LATIN SMALL LETTER I WITH ACUTE -->
+      <map code="0xee" name="uni00EE"/><!-- LATIN SMALL LETTER I WITH CIRCUMFLEX -->
+      <map code="0xef" name="uni00EF"/><!-- LATIN SMALL LETTER I WITH DIAERESIS -->
+      <map code="0xf0" name="uni00F0"/><!-- LATIN SMALL LETTER ETH -->
+      <map code="0xf1" name="uni00F1"/><!-- LATIN SMALL LETTER N WITH TILDE -->
+      <map code="0xf2" name="uni00F2"/><!-- LATIN SMALL LETTER O WITH GRAVE -->
+      <map code="0xf3" name="uni00F3"/><!-- LATIN SMALL LETTER O WITH ACUTE -->
+      <map code="0xf4" name="uni00F4"/><!-- LATIN SMALL LETTER O WITH CIRCUMFLEX -->
+      <map code="0xf5" name="uni00F5"/><!-- LATIN SMALL LETTER O WITH TILDE -->
+      <map code="0xf6" name="uni00F6"/><!-- LATIN SMALL LETTER O WITH DIAERESIS -->
+      <map code="0xf7" name="uni00F7"/><!-- DIVISION SIGN -->
+      <map code="0xf8" name="uni00F8"/><!-- LATIN SMALL LETTER O WITH STROKE -->
+      <map code="0xf9" name="uni00F9"/><!-- LATIN SMALL LETTER U WITH GRAVE -->
+      <map code="0xfa" name="uni00FA"/><!-- LATIN SMALL LETTER U WITH ACUTE -->
+      <map code="0xfb" name="uni00FB"/><!-- LATIN SMALL LETTER U WITH CIRCUMFLEX -->
+      <map code="0xfc" name="uni00FC"/><!-- LATIN SMALL LETTER U WITH DIAERESIS -->
+      <map code="0xfd" name="uni00FD"/><!-- LATIN SMALL LETTER Y WITH ACUTE -->
+      <map code="0xfe" name="uni00FE"/><!-- LATIN SMALL LETTER THORN -->
+      <map code="0xff" name="uni00FF"/><!-- LATIN SMALL LETTER Y WITH DIAERESIS -->
+    </cmap_format_4>
+  </cmap>
+
+  <loca>
+    <!-- The 'loca' table will be calculated by the compiler -->
+  </loca>
+
+
+  <name>
+    <namerecord nameID="0" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      Copyright 2020 The DM Mono Project Authors (https://www.github.com/googlefonts/dm-mono)
+    </namerecord>
+    <namerecord nameID="1" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      Hunter2
+    </namerecord>
+    <namerecord nameID="2" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      Regular
+    </namerecord>
+    <namerecord nameID="3" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      Hunter2-Regular-1.007
+    </namerecord>
+    <namerecord nameID="4" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      Hunter2
+    </namerecord>
+    <namerecord nameID="5" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      Version 1.007
+    </namerecord>
+    <namerecord nameID="6" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      Hunter2-Regular
+    </namerecord>
+    <namerecord nameID="13" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      Copyright 2020 The DM Mono Project Authors (https://www.github.com/googlefonts/dm-mono)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION &amp; CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+    </namerecord>
+    <namerecord nameID="14" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      https://openfontlicense.org/
+    </namerecord>
+    <namerecord nameID="0" platformID="3" platEncID="1" langID="0x409">
+      Copyright 2020 The DM Mono Project Authors (https://www.github.com/googlefonts/dm-mono)
+    </namerecord>
+    <namerecord nameID="1" platformID="3" platEncID="1" langID="0x409">
+      Hunter2
+    </namerecord>
+    <namerecord nameID="2" platformID="3" platEncID="1" langID="0x409">
+      Regular
+    </namerecord>
+    <namerecord nameID="3" platformID="3" platEncID="1" langID="0x409">
+      Hunter2-Regular-1.007
+    </namerecord>
+    <namerecord nameID="4" platformID="3" platEncID="1" langID="0x409">
+      Hunter2
+    </namerecord>
+    <namerecord nameID="5" platformID="3" platEncID="1" langID="0x409">
+      Version 1.007
+    </namerecord>
+    <namerecord nameID="6" platformID="3" platEncID="1" langID="0x409">
+      Hunter2-Regular
+    </namerecord>
+    <namerecord nameID="13" platformID="3" platEncID="1" langID="0x409">
+      Copyright 2020 The DM Mono Project Authors (https://www.github.com/googlefonts/dm-mono)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION &amp; CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+    </namerecord>
+    <namerecord nameID="14" platformID="3" platEncID="1" langID="0x409">
+      https://openfontlicense.org/
+    </namerecord>
+  </name>
+
+  <post>
+    <formatType value="2.0"/>
+    <italicAngle value="0.0"/>
+    <underlinePosition value="0"/>
+    <underlineThickness value="0"/>
+    <isFixedPitch value="0"/>
+    <minMemType42 value="0"/>
+    <maxMemType42 value="0"/>
+    <minMemType1 value="0"/>
+    <maxMemType1 value="0"/>
+    <psNames>
+      <!-- This file uses unique glyph names based on the information
+           found in the 'post' table. Since these names might not be unique,
+           we have to invent artificial names in case of clashes. In order to
+           be able to retain the original information, we need a name to
+           ps name mapping for those cases where they differ. That's what
+           you see below.
+            -->
+    </psNames>
+    <extraNames>
+      <!-- following are the name that are not taken from the standard Mac glyph order -->
+      <psName name="maskh"/>
+      <psName name="masku"/>
+      <psName name="maskn"/>
+      <psName name="maskt"/>
+      <psName name="maske"/>
+      <psName name="maskr"/>
+      <psName name="mask2"/>
+      <psName name="showh"/>
+      <psName name="showu"/>
+      <psName name="shown"/>
+      <psName name="showt"/>
+      <psName name="showe"/>
+      <psName name="showr"/>
+      <psName name="show2"/>
+      <psName name="reveal"/>
+      <psName name="uni0021"/>
+      <psName name="uni0022"/>
+      <psName name="uni0023"/>
+      <psName name="uni0024"/>
+      <psName name="uni0025"/>
+      <psName name="uni0026"/>
+      <psName name="uni0027"/>
+      <psName name="uni0028"/>
+      <psName name="uni0029"/>
+      <psName name="uni002B"/>
+      <psName name="uni002C"/>
+      <psName name="uni002D"/>
+      <psName name="uni002E"/>
+      <psName name="uni002F"/>
+      <psName name="uni0030"/>
+      <psName name="uni0031"/>
+      <psName name="uni0033"/>
+      <psName name="uni0034"/>
+      <psName name="uni0035"/>
+      <psName name="uni0036"/>
+      <psName name="uni0037"/>
+      <psName name="uni0038"/>
+      <psName name="uni0039"/>
+      <psName name="uni003A"/>
+      <psName name="uni003B"/>
+      <psName name="uni003C"/>
+      <psName name="uni003D"/>
+      <psName name="uni003E"/>
+      <psName name="uni003F"/>
+      <psName name="uni0040"/>
+      <psName name="uni0041"/>
+      <psName name="uni0042"/>
+      <psName name="uni0043"/>
+      <psName name="uni0044"/>
+      <psName name="uni0045"/>
+      <psName name="uni0046"/>
+      <psName name="uni0047"/>
+      <psName name="uni0048"/>
+      <psName name="uni0049"/>
+      <psName name="uni004A"/>
+      <psName name="uni004B"/>
+      <psName name="uni004C"/>
+      <psName name="uni004D"/>
+      <psName name="uni004E"/>
+      <psName name="uni004F"/>
+      <psName name="uni0050"/>
+      <psName name="uni0051"/>
+      <psName name="uni0052"/>
+      <psName name="uni0053"/>
+      <psName name="uni0054"/>
+      <psName name="uni0055"/>
+      <psName name="uni0056"/>
+      <psName name="uni0057"/>
+      <psName name="uni0058"/>
+      <psName name="uni0059"/>
+      <psName name="uni005A"/>
+      <psName name="uni005B"/>
+      <psName name="uni005C"/>
+      <psName name="uni005D"/>
+      <psName name="uni005E"/>
+      <psName name="uni005F"/>
+      <psName name="uni0060"/>
+      <psName name="uni0061"/>
+      <psName name="uni0062"/>
+      <psName name="uni0063"/>
+      <psName name="uni0064"/>
+      <psName name="uni0066"/>
+      <psName name="uni0067"/>
+      <psName name="uni0069"/>
+      <psName name="uni006A"/>
+      <psName name="uni006B"/>
+      <psName name="uni006C"/>
+      <psName name="uni006D"/>
+      <psName name="uni006F"/>
+      <psName name="uni0070"/>
+      <psName name="uni0071"/>
+      <psName name="uni0073"/>
+      <psName name="uni0076"/>
+      <psName name="uni0077"/>
+      <psName name="uni0078"/>
+      <psName name="uni0079"/>
+      <psName name="uni007A"/>
+      <psName name="uni007B"/>
+      <psName name="uni007C"/>
+      <psName name="uni007D"/>
+      <psName name="uni007E"/>
+      <psName name="uni00A0"/>
+      <psName name="uni00A1"/>
+      <psName name="uni00A2"/>
+      <psName name="uni00A3"/>
+      <psName name="uni00A4"/>
+      <psName name="uni00A5"/>
+      <psName name="uni00A6"/>
+      <psName name="uni00A7"/>
+      <psName name="uni00A8"/>
+      <psName name="uni00A9"/>
+      <psName name="uni00AA"/>
+      <psName name="uni00AB"/>
+      <psName name="uni00AC"/>
+      <psName name="uni00AD"/>
+      <psName name="uni00AE"/>
+      <psName name="uni00AF"/>
+      <psName name="uni00B0"/>
+      <psName name="uni00B1"/>
+      <psName name="uni00B2"/>
+      <psName name="uni00B3"/>
+      <psName name="uni00B4"/>
+      <psName name="uni00B5"/>
+      <psName name="uni00B6"/>
+      <psName name="uni00B7"/>
+      <psName name="uni00B8"/>
+      <psName name="uni00B9"/>
+      <psName name="uni00BA"/>
+      <psName name="uni00BB"/>
+      <psName name="uni00BC"/>
+      <psName name="uni00BD"/>
+      <psName name="uni00BE"/>
+      <psName name="uni00BF"/>
+      <psName name="uni00C0"/>
+      <psName name="uni00C1"/>
+      <psName name="uni00C2"/>
+      <psName name="uni00C3"/>
+      <psName name="uni00C4"/>
+      <psName name="uni00C5"/>
+      <psName name="uni00C6"/>
+      <psName name="uni00C7"/>
+      <psName name="uni00C8"/>
+      <psName name="uni00C9"/>
+      <psName name="uni00CA"/>
+      <psName name="uni00CB"/>
+      <psName name="uni00CC"/>
+      <psName name="uni00CD"/>
+      <psName name="uni00CE"/>
+      <psName name="uni00CF"/>
+      <psName name="uni00D0"/>
+      <psName name="uni00D1"/>
+      <psName name="uni00D2"/>
+      <psName name="uni00D3"/>
+      <psName name="uni00D4"/>
+      <psName name="uni00D5"/>
+      <psName name="uni00D6"/>
+      <psName name="uni00D7"/>
+      <psName name="uni00D8"/>
+      <psName name="uni00D9"/>
+      <psName name="uni00DA"/>
+      <psName name="uni00DB"/>
+      <psName name="uni00DC"/>
+      <psName name="uni00DD"/>
+      <psName name="uni00DE"/>
+      <psName name="uni00DF"/>
+      <psName name="uni00E0"/>
+      <psName name="uni00E1"/>
+      <psName name="uni00E2"/>
+      <psName name="uni00E3"/>
+      <psName name="uni00E4"/>
+      <psName name="uni00E5"/>
+      <psName name="uni00E6"/>
+      <psName name="uni00E7"/>
+      <psName name="uni00E8"/>
+      <psName name="uni00E9"/>
+      <psName name="uni00EA"/>
+      <psName name="uni00EB"/>
+      <psName name="uni00EC"/>
+      <psName name="uni00ED"/>
+      <psName name="uni00EE"/>
+      <psName name="uni00EF"/>
+      <psName name="uni00F0"/>
+      <psName name="uni00F1"/>
+      <psName name="uni00F2"/>
+      <psName name="uni00F3"/>
+      <psName name="uni00F4"/>
+      <psName name="uni00F5"/>
+      <psName name="uni00F6"/>
+      <psName name="uni00F7"/>
+      <psName name="uni00F8"/>
+      <psName name="uni00F9"/>
+      <psName name="uni00FA"/>
+      <psName name="uni00FB"/>
+      <psName name="uni00FC"/>
+      <psName name="uni00FD"/>
+      <psName name="uni00FE"/>
+      <psName name="uni00FF"/>
+    </extraNames>
+  </post>
+
+
+</ttFont>

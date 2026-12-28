@@ -1,0 +1,13 @@
+
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+languagesystem latn ENG;
+lookup WordMatch { sub maskh masku maskn maskt maske maskr mask2 by reveal; } WordMatch;
+feature liga { lookup WordMatch; } liga;
+feature calt { lookup WordMatch; } calt;
+feature rlig { lookup WordMatch; } rlig;
+feature ss01 {
+ sub maskh masku maskn maskt maske maskr maskt by reveal;
+ sub maskh masku by showh;
+ sub maskr mask2 by show2;
+} ss01;
